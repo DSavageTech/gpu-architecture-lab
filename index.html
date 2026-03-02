@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPU Architecture Lab | NVIDIA vs AMD 2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .gpu-gradient-nv { background: linear-gradient(90deg, #76b900 0%, #3a5d00 100%); }
+        .gpu-gradient-amd { background: linear-gradient(90deg, #ed1c24 0%, #910e13 100%); }
+        body { background-color: #0f172a; color: #f8fafc; }
+    </style>
+</head>
+<body class="font-sans antialiased">
+
+    <header class="py-16 px-4 text-center bg-slate-900 border-b border-slate-800">
+        <h1 class="text-5xl font-extrabold tracking-tight mb-4">
+            <span class="text-green-500">NVIDIA</span> vs <span class="text-red-600">AMD</span>
+        </h1>
+        <p class="text-xl text-slate-400 max-w-2xl mx-auto">
+            A technical deep-dive into the Blackwell and RDNA 4 architectures. 
+            Exploring the silicon that powers 2026's AI and Gaming revolution.
+        </p>
+        <div class="mt-8">
+            <a href="gpu-lab.zip" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-full font-bold transition">
+                Download Lab Materials (.zip)
+            </a>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4 py-12">
+        
+        <div class="grid md:grid-cols-2 gap-8 mb-16">
+            <div class="bg-slate-800 rounded-2xl p-8 border border-slate-700 hover:border-green-500 transition">
+                <div class="gpu-gradient-nv h-2 w-24 rounded-full mb-6"></div>
+                <h2 class="text-3xl font-bold mb-4">NVIDIA Blackwell</h2>
+                <p class="text-slate-400 mb-6">Focus: AI Supremacy & Path Tracing. Featuring 5th Gen Tensor Cores and native FP4 precision for LLM acceleration.</p>
+                <ul class="space-y-2 text-sm">
+                    <li class="flex items-center">✅ DLSS 4 Neural Shading</li>
+                    <li class="flex items-center">✅ 32GB GDDR7 Memory</li>
+                    <li class="flex items-center">✅ NVLink 5 Support</li>
+                </ul>
+            </div>
+
+            <div class="bg-slate-800 rounded-2xl p-8 border border-slate-700 hover:border-red-500 transition">
+                <div class="gpu-gradient-amd h-2 w-24 rounded-full mb-6"></div>
+                <h2 class="text-3xl font-bold mb-4">AMD RDNA 4</h2>
+                <p class="text-slate-400 mb-6">Focus: Rasterization Value & Chiplet Efficiency. Optimized for high-FPS 1440p gaming and open-source stacks.</p>
+                <ul class="space-y-2 text-sm">
+                    <li class="flex items-center">✅ FSR 4 Machine Learning</li>
+                    <li class="flex items-center) ">✅ Advanced Chiplet Packaging</li>
+                    <li class="flex items-center">✅ Industry-Leading Linux Drivers</li>
+                </ul>
+            </div>
+        </div>
+
+        <section class="bg-slate-900 rounded-xl overflow-hidden border border-slate-800">
+            <div class="p-6 border-b border-slate-800">
+                <h3 class="text-xl font-bold">Flagship Performance Metrics (2026)</h3>
+            </div>
+            <table class="w-full text-left border-collapse">
+                <thead>
+                    <tr class="bg-slate-800 text-slate-300 text-sm uppercase">
+                        <th class="p-4">Metric</th>
+                        <th class="p-4">RTX 5090</th>
+                        <th class="p-4 text-red-400">RX 9900 XTX</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-800">
+                    <tr>
+                        <td class="p-4 font-semibold">FP32 TFLOPS</td>
+                        <td class="p-4 text-green-400">101 TFLOPS</td>
+                        <td class="p-4">84 TFLOPS</td>
+                    </tr>
+                    <tr>
+                        <td class="p-4 font-semibold">VRAM Capacity</td>
+                        <td class="p-4">32GB GDDR7</td>
+                        <td class="p-4 text-red-400">24GB GDDR7</td>
+                    </tr>
+                    <tr>
+                        <td class="p-4 font-semibold">Memory Bandwidth</td>
+                        <td class="p-4 text-green-400">1.8 TB/s</td>
+                        <td class="p-4">1.2 TB/s</td>
+                    </tr>
+                    <tr>
+                        <td class="p-4 font-semibold">TDP / Power</td>
+                        <td class="p-4">550W</td>
+                        <td class="p-4 text-green-400">400W</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer class="py-12 text-center text-slate-500 text-sm">
+        <p>&copy; 2026 GPU Architecture Lab. Created for GitHub Pages.</p>
+    </footer>
+
+</body>
+</html>
